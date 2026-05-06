@@ -1,0 +1,25 @@
+{
+    "threads": 1,
+    "total_tokens": 10,
+    "captcha_timeout": 300,
+    "captcha_service": "capsolver",
+    "captcha_api_key": "",
+    "solver": {
+        "ai_service": "openrouter",
+        "ai_api_key": ""
+    },
+    "verification": {
+        "mail_provider": "cybertemp",
+        "mail_api_key": ""
+    },
+    "humanizer": {
+        "enabled": true,
+        "avatar": true,
+        "pronouns": true,
+        "bio": true,
+        "display_name": true
+    },
+    "logs": {
+        "censor_token": true
+    }
+}
